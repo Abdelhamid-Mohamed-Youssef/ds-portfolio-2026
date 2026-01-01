@@ -1,0 +1,29 @@
+[project]
+name = "ds-portfolio-2026"
+version = "0.1.0"
+description = "End-to-end DS portfolio: SQL, experimentation, ML, APIs, dashboards."
+requires-python = ">=3.12"
+dependencies = [
+  "pandas>=2.2.0",
+  "numpy>=2.0.0",
+  "scikit-learn>=1.5.0",
+  "scipy>=1.13.0",
+  "statsmodels>=0.14.2",
+  "matplotlib>=3.9.0",
+  "duckdb>=1.0.0",
+  "sqlalchemy>=2.0.0",
+  "psycopg[binary]>=3.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["projects", "shared"]
